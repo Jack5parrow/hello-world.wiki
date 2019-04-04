@@ -1,0 +1,1 @@
+This will serve as my diary for the financial software I want to develop. My inspiration is from the blog post (https://en.samt.ag/trade-execution), so I want to establish a portal that lets people access exchanges without the intermediary of a broker or an open source platform (maybe blockchain) to have access to market and trade financial securities. 
